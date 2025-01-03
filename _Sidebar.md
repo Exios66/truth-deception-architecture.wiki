@@ -5,7 +5,7 @@
 - [License (MIT)](https://github.com/Exios66/truth-deception-architecture/blob/main/LICENSE)
 
 #### Key Components
-- [Base Instructions](/Base_Instructions)
+- [Base Instructions](Chatbot_Profiles/Base_Instructions)
 - [Chatbot Profiles](/Chatbot_Profiles)
 - [Questions Database](/Questions_DB)
 - [Experimental Conditions](/Experimental_Conditions)
