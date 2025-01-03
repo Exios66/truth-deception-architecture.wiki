@@ -4,12 +4,14 @@
 - [Changelog](https://github.com/Exios66/truth-deception-architecture/blob/main/CHANGELOG.md)
 - [License (MIT)](https://github.com/Exios66/truth-deception-architecture/blob/main/LICENSE)
 
-#### Key Components
-- [Base Instructions](Chatbot_Profiles/Base_Instructions)
-- [Chatbot Profiles](/Chatbot_Profiles)
-- [Questions Database](/Questions_DB)
-- [Experimental Conditions](/Experimental_Conditions)
-- [Scripts](/Scripts)
+#### Key Wiki Components
+- [Chatbot Version Log - Wiki](https://github.com/Exios66/truth-deception-architecture/wiki/Chatbot-Profiles-Catalog)
+
+#### Key Repository Components
+
+- [Chatbot Profiles - Repository](https://github.com/Exios66/truth-deception-architecture/tree/main/Chatbot_Profiles)
+- [Questions Storage Database - Repository](https://github.com/Exios66/truth-deception-architecture/tree/main/Questions_DB)
+- [Scripts - Repository](https://github.com/Exios66/truth-deception-architecture/tree/main/Scripts)
 
 #### Featured Profiles
 - Alan Turing (Historical/Computational)
