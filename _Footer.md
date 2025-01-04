@@ -11,17 +11,9 @@
 
 ![GitHub Followers](https://img.shields.io/github/followers/Exios66?label=Follow&style=social)
 
-](https://github.com/Exios66)
-[
-
 ![GitHub Stars](https://img.shields.io/github/stars/Exios66/truth-deception-architecture?style=social)
 
-](https://github.com/Exios66/truth-deception-architecture)
-[
-
 ![GitHub License](https://img.shields.io/github/license/Exios66/truth-deception-architecture)
-
-](https://github.com/Exios66/truth-deception-architecture/blob/main/LICENSE)
 
 ## Connect with Us
 
