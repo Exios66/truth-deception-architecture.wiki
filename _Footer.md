@@ -7,8 +7,6 @@
 
 ![Secondary Language: R](https://img.shields.io/badge/language-R-red.svg)
 
-[
-
 ![GitHub Followers](https://img.shields.io/github/followers/Exios66?label=Follow&style=social)
 
 ![GitHub Stars](https://img.shields.io/github/stars/Exios66/truth-deception-architecture?style=social)
