@@ -6,6 +6,7 @@
 
 #### Key Wiki Components
 - [Chatbot Version Log - Wiki](https://github.com/Exios66/truth-deception-architecture/wiki/Chatbot-Profiles-Catalog)
+- [Experimental Questions Information - Wiki](https://github.com/Exios66/truth-deception-architecture/wiki/Experimental-Question-Datasets)
 
 #### Key Repository Components
 
