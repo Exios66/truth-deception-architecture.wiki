@@ -1,6 +1,5 @@
 # HTML Soundboard Documentation
 
-(https://github.com/Exios66/Soundboard-Python/releases)
 [![GitHub issues](https://img.shields.io/github/issues/Exios66/Soundboard-Python.svg)](https://github.com/Exios66/Soundboard-Python/issues)
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fexios66.github.io%2Ftruth-deception-architecture%2F)](https://exios66.github.io/truth-deception-architecture/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
