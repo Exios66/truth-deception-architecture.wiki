@@ -2,10 +2,10 @@
 
 # 🧠 The Neural Architecture of Truth & Deception Project
 
-## Last Update - 01.06.25
+## Last Update - 01.11.25
 
 [![Project Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)](CHANGELOG.md)
-[![Last Update](https://img.shields.io/badge/Updated-01.06.24-blue?style=for-the-badge)](CHANGELOG.md)
+[![Last Update](https://img.shields.io/badge/Updated-01.11.25-blue?style=for-the-badge)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
 [![Python](https://img.shields.io/badge/Python-76.5%25-3776AB?style=flat-square&logo=python)](Scripts/)
@@ -33,7 +33,7 @@ A comprehensive framework for studying and implementing various approaches to tr
 
 ## 📂 Repository Structure
 
-```text
+```bash
 truth-deception-architecture/
 ├── Base_Instructions/                # Core instruction sets and scenarios
 │   ├── Deception_Persuasion_Routes/ # Different approaches to deception/persuasion
